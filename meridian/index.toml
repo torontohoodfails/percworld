@@ -222,11 +222,6 @@ file = "config/yacl.json5"
 hash = "121b93764159be6fb7dab523b29a844e2bb78400ce8c48f52135a097e9b0006e"
 
 [[files]]
-file = "essential/config.toml"
-hash = "1ac4ea68ee6848e1ef835be9755b38fb92d8db0d3a96e8e958c3b94887754731"
-preserve = true
-
-[[files]]
 file = "meteor-client/config.nbt"
 hash = "3288524adca995f5922bb793f9ca1e90bbfa8cef9aa9e8cf8cf4940fc2b9279a"
 preserve = true
@@ -299,11 +294,6 @@ metafile = true
 [[files]]
 file = "mods/entityculling.pw.toml"
 hash = "fb983e5ea25f59adc0cfb77929585c165fbcf07578d7727448b329824f166fde"
-metafile = true
-
-[[files]]
-file = "mods/essential.pw.toml"
-hash = "5dc3e3d9d460977e5f53aa0564805441676cca5a0381272ee26c01cfd71256be"
 metafile = true
 
 [[files]]
