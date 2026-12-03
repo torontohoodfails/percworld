@@ -372,7 +372,7 @@ metafile = true
 
 [[files]]
 file = "mods/meridian-tweaks-1.0.0.jar"
-hash = "a58aecd5c5f99443e050624579d7371e86cb8f9e7f56dc419a19efadcf4ef35f"
+hash = "673c91a6488878d3ec0bcdaf02fc5041bc81777eee0592fee4d0cbbd38dc870c"
 
 [[files]]
 file = "mods/meteor-client-1.21.11-86.jar"
@@ -464,8 +464,8 @@ preserve = true
 
 [[files]]
 file = "resourcepacks/civplus.zip"
-hash = "be96e3a5f35e8a30271f7e84ca2fac84f599ae0dc14c3e7c01e59f539637b764"
+hash = "003b3e98b438cbdd5929759b7964ebc822640411000dd29dc4738bfd7dd581be"
 
 [[files]]
 file = "resourcepacks/civplus.zip.sha1"
-hash = "c8dac6cc478cb763e7016be575d48a8c9cd028073e8e24faf69a5c35341dc21f"
+hash = "a0c77fc6e3ed0141f188acee8f3794c159d41e50cc176ed5ad645d23799c73a5"
