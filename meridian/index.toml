@@ -372,7 +372,7 @@ metafile = true
 
 [[files]]
 file = "mods/meridian-tweaks-1.0.0.jar"
-hash = "5745238d56d9f9c4cea1d904614d0c34ddab683981021c2f70501027affed539"
+hash = "95b19e3eb60b5f50ca5406450062f5091c929172b4e49e9d95331789f16fe049"
 
 [[files]]
 file = "mods/meteor-client-1.21.11-86.jar"
